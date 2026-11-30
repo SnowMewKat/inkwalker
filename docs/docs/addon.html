@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install Inkwalker for WoW (early alpha)</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="guide">
+    <nav><a href="../index.html">Inkwalker</a> · Addon guide</nav>
+    <h1>Install Inkwalker for WoW</h1>
+    <p class="lede">For World of Warcraft: Forever (game version 1.60). About five minutes. Nothing else is needed: no Studio, no account, no AI.</p>
+
+    <h2>1. Download</h2>
+    <p><a class="button primary" href="https://github.com/SnowMewKat/inkwalker/releases/latest/download/Inkwalker-for-WoW.zip">Download the addon</a></p>
+    <p class="muted">The file is <code>Inkwalker-for-WoW.zip</code>. Your browser puts it in your Downloads folder.</p>
+
+    <h2>2. Find your AddOns folder</h2>
+    <ol class="steps">
+      <li>Close World of Warcraft if it is running.</li>
+      <li>In the Battle.net app, select World of Warcraft, choose <strong>Forever</strong> in the version list, then press the gear next to Play and choose <strong>Show in Explorer</strong>.</li>
+      <li>Open the <span class="path">_forever_</span> folder, then <span class="path">Interface</span>, then <span class="path">AddOns</span>.
+        <div class="note">No <span class="path">Interface</span> or <span class="path">AddOns</span> folder? Make them: right-click, New, Folder, and name them exactly like that.</div></li>
+    </ol>
+    <p class="muted">The usual place is <span class="path">C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns</span></p>
+
+    <h2>3. Put Inkwalker in it</h2>
+    <ol class="steps">
+      <li>Right-click <code>Inkwalker-for-WoW.zip</code> in Downloads and choose <strong>Extract All</strong>.</li>
+      <li>Inside you'll find a folder called <strong>Inkwalker</strong>. Move that folder into <span class="path">AddOns</span>.
+        <div class="note note--warn">The result must be <span class="path">AddOns\Inkwalker\Inkwalker.toc</span>. If you see <span class="path">AddOns\Inkwalker-for-WoW\Inkwalker\...</span>, move the inner Inkwalker folder up one level, or the game won't find it.</div></li>
+    </ol>
+
+    <h2>4. Turn it on and meet your companion</h2>
+    <ol class="steps">
+      <li>Start the game. On the character screen, press <strong>AddOns</strong> (bottom left) and make sure <strong>Inkwalker</strong> is ticked.</li>
+      <li>Log in. A window asks you to <strong>Choose a starter</strong>: twelve companions with their own voices. Pick one and press <strong>Travel with</strong> their name. You can also make your own, or travel alone for now.</li>
+      <li>Your companion appears beside you. <strong>Click them to talk</strong>, or type <code>/iw</code> for everything else.</li>
+    </ol>
+    <p>Things to try: say hello, ask them something, sit down together (<code>/iw rest</code>) for fireside topics, and just play. They notice places, level-ups and close calls, and keep quiet in fights. You can always reply, even mid-fight.</p>
+
+    <h2>Updating</h2>
+    <ol class="steps">
+      <li>Close the game.</li>
+      <li>Delete the old <span class="path">AddOns\Inkwalker</span> folder and put the new one in its place.</li>
+    </ol>
+    <div class="note">Your companion's memories are <strong>not</strong> in the Inkwalker folder, so updating never touches them. They live in <span class="path">_forever_\WTF\Account\YOUR ACCOUNT\SavedVariables\Inkwalker.lua</span>.</div>
+
+    <h2>Backing up and uninstalling</h2>
+    <ul class="points">
+      <li><strong>Back up:</strong> with the game closed, copy <span class="path">Inkwalker.lua</span> (above) somewhere safe.</li>
+      <li><strong>Uninstall:</strong> delete <span class="path">AddOns\Inkwalker</span>. Your memories stay in <span class="path">Inkwalker.lua</span>, so you can come back later.</li>
+      <li><strong>Start completely fresh:</strong> also delete <span class="path">Inkwalker.lua</span>. This erases your companions and their memories.</li>
+    </ul>
+
+    <h2>Adding Studio later</h2>
+    <p>Optional. <a href="studio.html">Install Studio</a>; it finds your game on its own. After you play and log out (or type <code>/reload</code>), Studio asks whether the character you played is new, and your adventures arrive in its Chronicle. Studio only reads the game's saved data. It never changes anything in the game.</p>
+
+    <h2>If something's wrong</h2>
+    <dl class="qa">
+      <dt>No companion appears.</dt>
+      <dd>Check the AddOns list on the character screen has Inkwalker ticked, and that the folder is <span class="path">AddOns\Inkwalker</span> (step 3). Then type <code>/iw companions</code> to choose one.</dd>
+      <dt>The AddOns list says "out of date".</dt>
+      <dd>Tick <strong>Load out of date AddOns</strong>. Inkwalker is built for game version 1.60.</dd>
+      <dt>A red error box mentions Inkwalker.</dt>
+      <dd>Type <code>/iw report</code>, copy what it shows, and send it with the <a href="https://indecisive-blob-378.notion.site/42662a5be72d80ec8d8ec463681a58ab" rel="noopener">feedback form</a>.</dd>
+      <dt>My companion talks too much, or too little.</dt>
+      <dd>Type <code>/iw settings</code>. <code>/iw quiet</code> makes them speak only when it matters.</dd>
+      <dt>Which version do I have?</dt>
+      <dd>Type <code>/iw report</code>: the first lines show it.</dd>
+    </dl>
+
+    <p class="muted"><a href="../index.html#feedback">Send feedback</a> · <a href="privacy.html">Privacy</a></p>
+  </main>
+</body>
+</html>

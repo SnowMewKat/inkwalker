@@ -1,0 +1,18 @@
+name: Bug report
+description: Something broke or behaved wrongly.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please don't paste private writing, account names or anything you wouldn't want public. This repository is public.
+  - type: dropdown
+    id: product
+    attributes: { label: Which part, options: [Addon, Desktop app, Both, Website] }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: What you did, what you expected, what happened instead. }
+    validations: { required: true }
+  - type: textarea
+    id: diagnostics
+    attributes: { label: Diagnostic report (optional), description: "Addon: /iw report. Desktop: Settings, Diagnostics. Read it before pasting.", render: text }

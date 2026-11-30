@@ -1,0 +1,8 @@
+name: Idea or suggestion
+description: Something you'd like Inkwalker to do.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: The idea, description: What you'd like, and the moment that made you want it. }
+    validations: { required: true }

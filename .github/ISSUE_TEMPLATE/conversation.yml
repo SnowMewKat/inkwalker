@@ -1,0 +1,11 @@
+name: Conversation or story issue
+description: A companion misunderstood you, repeated itself, broke character, or said something it shouldn't know.
+labels: [storytelling]
+body:
+  - type: textarea
+    id: excerpt
+    attributes: { label: The exchange, description: "Just the few lines around it. Leave out anything private.", render: text }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What would have felt right }

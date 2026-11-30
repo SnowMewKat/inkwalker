@@ -1,0 +1,70 @@
+/* Inkwalker site: the Field Journal palette from Studio (paper, ink, cloth), one stylesheet, no
+   build step. Restrained: clear downloads first, warmth from type and paper, not decoration. */
+:root {
+  --paper: #f4eedf; --page: #faf6ec; --paper-deep: #ebe3cf; --rule: #cfc5ab; --rule-soft: #e2dac6;
+  --ink: #203b35; --ink-soft: #3f544d; --ink-faint: #56665f;
+  --action: #355e85; --action-deep: #284a6b; --action-ink: #fff;
+  --cloth: #2f4a42; --mark: #a64131;
+  --display: Georgia, Cambria, "Times New Roman", serif;
+  --ui: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --measure: 62ch;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); font: 18px/1.6 var(--display); }
+body { margin: 0; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--action); }
+h1, h2, h3 { font-weight: 400; line-height: 1.2; margin: 0 0 0.5em; text-wrap: balance; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.15rem; }
+p, li { max-width: var(--measure); }
+code, kbd { font: 0.88em ui-monospace, Consolas, monospace; background: var(--paper-deep); padding: 1px 5px; border-radius: 4px; }
+.lede { font-size: 1.1rem; color: var(--ink-soft); }
+.muted { color: var(--ink-faint); font-size: 0.9rem; }
+
+.wordmark { font: 1.3rem var(--display); display: flex; align-items: center; gap: 10px; margin: 0 0 1.2rem; }
+.wordmark__mark { color: var(--cloth); }
+.tag { font: 600 0.72rem var(--ui); letter-spacing: 0.06em; text-transform: uppercase; color: #fff; background: var(--mark); padding: 3px 8px; border-radius: 4px; }
+
+.button { display: inline-block; font: 600 0.95rem var(--ui); text-decoration: none; padding: 11px 20px; border-radius: 6px;
+  border: 1px solid var(--rule); color: var(--ink); background: var(--page); }
+.button.primary { background: var(--action); border-color: var(--action-deep); color: var(--action-ink); }
+.button:hover { filter: brightness(1.06); }
+.button:focus-visible, a:focus-visible { outline: 3px solid var(--action); outline-offset: 2px; }
+
+.masthead, main, .footer, .guide { max-width: 1040px; margin: 0 auto; padding-inline: 24px; }
+.masthead { padding-top: clamp(40px, 7vw, 80px); padding-bottom: 28px; }
+
+.downloads { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.download { background: var(--page); border: 1px solid var(--rule); border-radius: 10px; padding: 24px 26px; box-shadow: 0 14px 30px -26px #203b3599; }
+.download h2 { margin-bottom: 0.2em; }
+.download__for { font: 0.92rem var(--ui); color: var(--ink-soft); }
+.download__next { font: 0.95rem var(--ui); margin: 12px 0 0; }
+.release-line { font: 0.9rem var(--ui); color: var(--ink-faint); margin: 14px 0 0; max-width: none; }
+
+.spread { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 48px 0 16px; border-top: 1px solid var(--rule); margin-top: 48px; }
+.points { padding-left: 1.1em; margin: 0; }
+.points li { margin-bottom: 0.55em; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 24px 0 8px; }
+.gallery img { border-radius: 6px; border: 1px solid var(--rule); }
+.gallery figcaption { font: 0.85rem var(--ui); color: var(--ink-faint); margin-top: 6px; }
+.notes { display: grid; grid-template-columns: 3fr 2fr; gap: 40px; border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 40px; }
+.footer { border-top: 1px solid var(--rule); margin-top: 56px; padding-top: 24px; padding-bottom: 48px; font: 0.85rem var(--ui); color: var(--ink-faint); }
+
+/* Guides: one column, numbered steps, a note where something can go wrong. */
+.guide { padding-top: 32px; padding-bottom: 48px; }
+.guide nav { font: 0.9rem var(--ui); margin-bottom: 24px; }
+.guide h2 { margin-top: 1.6em; }
+.steps { padding-left: 1.3em; }
+.steps > li { margin-bottom: 0.9em; }
+.note { background: var(--page); border: 1px solid var(--rule); border-left: 4px solid var(--cloth); border-radius: 6px; padding: 12px 16px; margin: 12px 0; max-width: var(--measure); }
+.note--warn { border-left-color: var(--mark); }
+.path { font: 0.9em ui-monospace, Consolas, monospace; background: var(--paper-deep); padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+dl.qa dt { font-weight: 600; margin-top: 1em; }
+dl.qa dd { margin: 0.2em 0 0; max-width: var(--measure); }
+
+@media (max-width: 820px) {
+  .downloads, .spread, .gallery, .notes { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
