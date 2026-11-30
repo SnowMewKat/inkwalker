@@ -1,0 +1,40 @@
+Inkwalker (early alpha)
+Copyright (c) 2026 SnowMewKat. All rights reserved.
+
+This covers the Inkwalker for WoW addon, Inkwalker Studio, and the writing, starter characters,
+artwork, website and documentation that come with them ("Inkwalker"), except the third-party
+components noted below.
+
+Limited permission for alpha testing
+
+You may download, install and use Inkwalker on your own computers for your own personal,
+non-commercial use, to try it and give feedback, for as long as this alpha permission is offered.
+
+Without separate written permission, you may not:
+- share, re-upload or redistribute Inkwalker or any part of it (point people to the download
+  page instead);
+- copy, modify, translate or build on its code, writing, characters or artwork;
+- sell it or use it commercially.
+
+What you write in Inkwalker Studio, and what your companion remembers about your own play, is
+yours. This permission does not claim it.
+
+No warranty
+
+Inkwalker is an early alpha. It is provided "as is", without warranty of any kind, express or
+implied. To the extent the law allows, the author is not liable for any claim, damages or other
+liability arising from its use. Keep backups of anything you care about.
+
+Third-party components
+
+Inkwalker Studio is built on Electron (MIT License), which includes Chromium, Node.js and other
+open-source components. Their licenses are in the Studio download: LICENSE and
+LICENSES.chromium.html in the "Inkwalker Studio" folder. Nothing here limits the rights those
+licenses give you over those components.
+
+Not affiliated with Blizzard
+
+Inkwalker is a fan-made project and is not affiliated with or endorsed by Blizzard Entertainment.
+World of Warcraft is a trademark of Blizzard Entertainment, Inc.
+
+This permission may be replaced by a different license in a later release.

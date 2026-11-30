@@ -8,4 +8,6 @@ A companion for the road in World of Warcraft: Forever, and Inkwalker Studio, a 
 
 This repository holds the website, documentation and release files. Inkwalker is developed elsewhere; releases are published here after review.
 
+**License:** all rights reserved, with permission to install and use it for your own personal alpha testing. See [LICENSE](LICENSE).
+
 Inkwalker is a fan-made project and is not affiliated with or endorsed by Blizzard Entertainment.

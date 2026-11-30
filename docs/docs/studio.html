@@ -27,9 +27,13 @@
     <h2>3. Open it</h2>
     <ol class="steps">
       <li>Open the extracted <strong>Inkwalker Studio</strong> folder and double-click <strong>Inkwalker Studio.exe</strong> (the "Application" file).</li>
-      <li>The first time, Windows may say <em>"Windows protected your PC"</em>. That is because this alpha isn't code-signed yet. Press <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+      <li>The first time, Windows may say <em>"Windows protected your PC"</em>. Press <strong>More info</strong>, then <strong>Run anyway</strong>. (Why this happens is just below.)</li>
       <li>Tip: right-click <strong>Inkwalker Studio.exe</strong>, choose <strong>Send to</strong>, <strong>Desktop (create shortcut)</strong>, so you can open it from your desktop next time.</li>
     </ol>
+
+    <div class="note">
+      <strong>About the Windows warning.</strong> Apps from big publishers carry a paid "code signing" certificate that tells Windows who made them. This alpha doesn't have one yet, so Windows can't name the publisher and shows a warning until enough people have run the app. It means Windows doesn't know the publisher yet, not that it found a problem. If you want to be sure your download is the real one, the release page lists a SHA-256 checksum: in PowerShell, <code>Get-FileHash Inkwalker-Studio-Windows.zip</code> should print the same value. The file and folder icon may also look like a plain atom (the Electron logo); that is expected in this alpha.
+    </div>
 
     <h2>4. Your first character</h2>
     <ol class="steps">
