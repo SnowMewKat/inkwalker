@@ -68,3 +68,7 @@ dl.qa dd { margin: 0.2em 0 0; max-width: var(--measure); }
   .downloads, .spread, .gallery, .notes { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Both download buttons line up, whatever the text above them. */
+.download { display: flex; flex-direction: column; }
+.download .button { align-self: flex-start; margin-top: auto; }
